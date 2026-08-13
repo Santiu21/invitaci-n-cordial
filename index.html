@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Para la chica más hermosa ❤️</title>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <!-- =========================
+       INICIO
+  ========================= -->
+
+  <section id="home" class="screen active">
+
+    <div class="content">
+
+      <div class="small">
+        Para mi Tutu que me acompañó en las mil y una
+      </div>
+
+      <h1>
+        Cuatro años<br>
+        juntitos.
+      </h1>
+
+      <p class="intro">
+        Antes de proseguir
+        a un día especial y besho,
+        quería regalarte
+        unos minutos pq soy nerd.
+      </p>
+
+      <button class="btn" onclick="showScreen('music')">
+        dale godito
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       PLAYLIST
+  ========================= -->
+
+  <section id="music" class="screen">
+
+    <div class="content">
+
+      <div class="small">
+        PRIMERO Y PRINCIPAL
+      </div>
+
+      <h2 class="section-title">
+        Nuestra musiquita
+      </h2>
+
+      <p class="section-text">
+        Hay canciones que inevitablemente me hacen
+        pensar en vos... Y me gustaría mostrarte todo
+        lo que siento desde distintas voces jeje
+      </p>
+
+      <div class="music-card">
+
+        <div class="vinyl"></div>
+
+        <div class="song">
+          Nosotros en musica
+        </div>
+
+        <div class="artist">
+          Un poquito de nuestra aventura de ya 4 años
+        </div>
+
+        <br>
+
+        <button class="btn" onclick="openSpotify()">
+          ▶ Escuchar
+        </button>
+
+      </div>
+
+      <button class="btn" onclick="showScreen('messages')">
+        Qué más
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       MENSAJES
+  ========================= -->
+
+  <section id="messages" class="screen">
+
+    <div class="content">
+
+      <div class="small">
+        AHORA BEBÉ VA A HABLAR
+      </div>
+
+      <h2 class="section-title">
+        Unas palabritas
+      </h2>
+
+      <p class="section-text">
+        Algunas de estas cositas te las repito siempre...
+        Pero otras no
+      </p>
+
+      <div class="message-card">
+        <p class="message">
+          Gracias por estos cuatro años de tantas aventuras
+        </p>
+      </div>
+
+      <div class="message-card">
+        <p class="message">
+          Gracias por hacer que incluso los días normales
+          se sientan únicos en tu compañía
+        </p>
+      </div>
+
+      <div class="message-card">
+        <p class="message">
+          Y gracias por no rendirte conmigo tutú,
+          no podría seguir sin vos pq sos mi fortaleza
+        </p>
+      </div>
+
+      <button class="btn" onclick="showScreen('things')">
+        todavía queda algo
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       COSAS QUE AMO
+  ========================= -->
+
+  <section id="things" class="screen">
+
+    <div class="content">
+
+      <div class="small">
+        TUTUFACTOS
+      </div>
+
+      <h2 class="section-title">
+        Cosas que amo de vos
+      </h2>
+
+      <p class="section-text">
+        Tocá los corazones.
+      </p>
+
+      <div class="hearts">
+
+        <button
+          class="heart"
+          onclick="showLove('Tu forma de ser cuando decis que sos bebé ❤️')">
+          ♡
+        </button>
+
+        <button
+          class="heart"
+          onclick="showLove('La manera en que demostras tu amor y personalidad real conmigo.')">
+          ♡
+        </button>
+
+        <button
+          class="heart"
+          onclick="showLove('Tus sueños respecto a nuestro futuro y bebés.')">
+          ♡
+        </button>
+
+        <button
+          class="heart"
+          onclick="showLove('Cómo hacés que cualquier lugar se sienta como casa y cada comidita tenga tu toque mágico.')">
+          ♡
+        </button>
+
+        <button
+          class="heart"
+          onclick="showLove('Tus enchinchadas, celos, cara de bebé loca y dramas tan vos.')">
+          ♡
+        </button>
+
+        <button
+          class="heart"
+          onclick="showLove('Vos. Simplemente vos... Y tus titis')">
+          ♡
+        </button>
+
+      </div>
+
+      <br><br>
+
+      <button class="btn" onclick="showScreen('final')">
+        AHORA SI
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       INVITACIÓN
+  ========================= -->
+
+  <section id="final" class="screen">
+
+    <div class="content">
+
+      <div class="heart-big">
+        ♥
+      </div>
+
+      <div class="small">
+        Parte final
+      </div>
+
+      <h2 class="section-title">
+        Estás lista?
+      </h2>
+
+      <p class="intro">
+        ¿Me acompañás a celebrar
+        nuestros cuatro años? jejeje
+      </p>
+
+      <div class="invitation">
+
+        <div class="date">
+          14 · 08 · 2026
+        </div>
+
+        <p>
+          Tengo preparada una noche
+          para nosotros salvajosa
+        </p>
+
+        <br>
+
+        <p>
+          📍 La Tanita pastitas rikas, Quilmes city<br>
+          🕘 20:30
+        </p>
+
+        <button class="btn maps-btn" onclick="openMaps()">
+          📍 Ver ubicación
+        </button>
+
+      </div>
+
+      <button class="btn" onclick="startQuestions()">
+        Continuar ❤️
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       PREGUNTAS
+  ========================= -->
+
+  <section id="questions" class="screen">
+
+    <div class="content">
+
+      <div id="questionNumber" class="question-number">
+        PREGUNTA 1
+      </div>
+
+      <div id="questionText" class="question">
+        ¿aceptas salir conmigo
+        para celebrar nuestros
+        cuatro años?
+      </div>
+
+      <div class="question-buttons">
+
+        <button
+          id="yesButton"
+          class="btn yes-btn"
+          onclick="answerYes()">
+          Sí, obvio ❤️
+        </button>
+
+        <button
+          id="noButton"
+          class="btn no-btn"
+          onclick="answerNo()">
+          No :p
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       OK / REDIRECCIÓN
+  ========================= -->
+
+  <section id="rejected" class="screen">
+
+    <div class="content">
+
+      <div class="ok-text">
+        OK.
+      </div>
+
+      <div class="loading-text">
+        Redirigiendo...
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       RECUERDOS
+  ========================= -->
+
+  <section id="memories" class="screen">
+
+    <div class="content">
+
+      <div class="small">
+        Antes de irte...
+      </div>
+
+      <h2 class="section-title">
+        Un pedacito de nosotros
+      </h2>
+
+      <p class="section-text">
+        Cuatro años tienen demasiados recuerdos
+        para ponerlos todos acá. Pero es un recap
+      </p>
+
+      <div class="timeline">
+
+        <!-- FOTO 1 -->
+
+        <div class="memory">
+
+          <img
+            src="./img/2022.jpg"
+            alt="Nuestro primer beso captado en cámara"
+          >
+
+          <div class="memory-date">
+            2022
+          </div>
+
+          <div class="memory-title">
+            éramos muy chiquitos y recién empezaba todo
+          </div>
+
+          <div class="memory-text">
+            me acuerdo perfectamente de la sensación
+            de maripositas de esa vez. Además de tu
+            aromita rico y tus ojos marrones viéndome
+            fijamente.
+          </div>
+
+        </div>
+
+
+        <!-- FOTO 2 -->
+
+        <div class="memory">
+
+          <img
+            src="./img/2023.jpg"
+            alt="Primeras vacaciones"
+          >
+
+          <div class="memory-date">
+            2023
+          </div>
+
+          <div class="memory-title">
+            the love is god, turururu
+          </div>
+
+          <div class="memory-text">
+            esta fue de las primeras saliditas que tuvimos
+            en esas vacaciones, yo había estado en el mar
+            y tenía una re noni, vos te veías epléndida
+            como siempre. la pasamos muy nino.
+          </div>
+
+        </div>
+
+
+        <!-- FOTO 3 -->
+
+        <div class="memory">
+
+          <img
+            src="./img/2024.jpg"
+            alt="Nuestro recuerdo de 2024"
+          >
+
+          <div class="memory-date">
+            2024
+          </div>
+
+          <div class="memory-title">
+            Otro capítulo
+          </div>
+
+          <div class="memory-text">
+            Este fue un mes muy distinto para nosotros
+            pq comenzaba la vida adulta, pero la recibimos
+            muy bien sabiendo que estábamos del mismo equipo.
+            También lloraste por mi brazo.
+          </div>
+
+        </div>
+
+
+        <!-- FOTO 4 -->
+
+        <div class="memory">
+
+          <img
+            src="./img/2025.jpg"
+            alt="Nuestro recuerdo de 2025"
+          >
+
+          <div class="memory-date">
+            2025
+          </div>
+
+          <div class="memory-title">
+            Seguimos acá
+          </div>
+
+          <div class="memory-text">
+            este fue de nuestros mejores años, elegí esta
+            foto pq somos dos reyes. Fuimos a un hotel,
+            a otra provincia, a ver a Tii y ser aplastados.
+            Lo más lindo es que seguíamos muy unidos y
+            con el amor intacto, tal cual ahora, porque
+            estamos creciendo y lo hacemos juntos muy juntos.
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="memory-final">
+
+        <div class="heart-big">
+          ♥
+        </div>
+
+        <h2 class="section-title">
+          Y esto recién
+          es una parte.
+        </h2>
+
+        <p class="section-text">
+          Feliz cuarto cuarto aniversario meme tutu.
+          <br>
+          Te amo muchísimo.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       POPUP
+  ========================= -->
+
+  <div
+    id="messageOverlay"
+    class="message-overlay"
+    onclick="closeLove(event)"
+  >
+
+    <div class="love-popup">
+
+      <div class="popup-heart">
+        ♥
+      </div>
+
+      <p
+        id="popupMessage"
+        class="popup-message">
+      </p>
+
+      <button class="btn" onclick="closeLove()">
+        Cerrar
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <script src="./script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,570 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: #171214;
+  color: #f8eeee;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+.screen {
+  min-height: 100vh;
+  display: none;
+  padding: 35px 24px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  animation: fadeIn 0.7s ease;
+}
+
+.screen.active {
+  display: flex;
+}
+
+.content {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* =========================
+   INICIO
+========================= */
+
+#home {
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      #5b3038 0%,
+      transparent 45%
+    ),
+    #171214;
+}
+
+.small {
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  opacity: 0.65;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(42px, 12vw, 70px);
+  font-weight: normal;
+  line-height: 1.05;
+  margin-bottom: 25px;
+}
+
+.intro {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #dfcbcf;
+  margin-bottom: 45px;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn {
+  border: 1px solid #b77d88;
+  background: transparent;
+  color: #f8eeee;
+  padding: 14px 28px;
+  border-radius: 100px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #b77d88;
+  color: #171214;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.maps-btn {
+  margin-top: 22px;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+.section-title {
+  font-size: 38px;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.section-text {
+  color: #d8c5c9;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+/* =========================
+   PLAYLIST
+========================= */
+
+.music-card {
+  background: #241c1f;
+  border: 1px solid #49363b;
+  border-radius: 20px;
+  padding: 30px 20px;
+  margin-bottom: 25px;
+}
+
+.vinyl {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+
+  background:
+    repeating-radial-gradient(
+      circle,
+      #161214 0px,
+      #161214 3px,
+      #292124 4px,
+      #161214 5px
+    );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  animation: spin 8s linear infinite;
+}
+
+.vinyl::after {
+  content: "";
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #b77d88;
+}
+
+.song {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.artist {
+  opacity: 0.55;
+  font-size: 14px;
+}
+
+/* =========================
+   MENSAJES
+========================= */
+
+.message-card {
+  min-height: 150px;
+  background: #241c1f;
+  border-radius: 20px;
+  padding: 35px 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #49363b;
+  margin-bottom: 20px;
+}
+
+.message {
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+/* =========================
+   CORAZONES
+========================= */
+
+.hearts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.heart {
+  aspect-ratio: 1;
+  border-radius: 18px;
+  border: 1px solid #49363b;
+  background: #241c1f;
+  color: #d28b98;
+  font-size: 27px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.heart:hover {
+  transform: scale(1.05);
+  background: #302226;
+}
+
+.heart:active {
+  transform: scale(0.92);
+}
+
+/* =========================
+   POPUP
+========================= */
+
+.message-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(10, 7, 8, 0.78);
+  backdrop-filter: blur(7px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 25px;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s ease;
+
+  z-index: 1000;
+}
+
+.message-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.love-popup {
+  width: 100%;
+  max-width: 390px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #332326,
+      #21191c
+    );
+
+  border: 1px solid #74515a;
+  border-radius: 25px;
+
+  padding: 40px 28px 30px;
+
+  text-align: center;
+
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.5);
+
+  transform:
+    translateY(25px)
+    scale(0.96);
+
+  transition:
+    transform 0.4s ease;
+}
+
+.message-overlay.show .love-popup {
+  transform:
+    translateY(0)
+    scale(1);
+}
+
+.popup-heart {
+  font-size: 38px;
+  color: #d58c99;
+  margin-bottom: 22px;
+  animation: heartbeat 2s infinite;
+}
+
+.popup-message {
+  font-size: 22px;
+  line-height: 1.6;
+  color: #f8eeee;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   INVITACIÓN
+========================= */
+
+#final {
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      #66333d 0%,
+      transparent 50%
+    ),
+    #171214;
+}
+
+.date {
+  font-size: 17px;
+  letter-spacing: 2px;
+  color: #d59ca6;
+  margin: 25px 0;
+}
+
+.invitation {
+  background:
+    rgba(255, 255, 255, 0.04);
+
+  border:
+    1px solid #594148;
+
+  border-radius: 20px;
+
+  padding: 30px 20px;
+
+  margin: 30px 0;
+}
+
+.invitation p {
+  line-height: 1.8;
+  color: #dfcbcf;
+}
+
+.heart-big {
+  font-size: 55px;
+  margin-bottom: 25px;
+  animation: heartbeat 2s infinite;
+}
+
+/* =========================
+   PREGUNTAS
+========================= */
+
+#questions {
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      #4c2930 0%,
+      transparent 50%
+    ),
+    #171214;
+}
+
+.question-number {
+  font-size: 13px;
+  letter-spacing: 3px;
+  opacity: 0.5;
+  margin-bottom: 25px;
+}
+
+.question {
+  font-size: 29px;
+  line-height: 1.35;
+  margin-bottom: 40px;
+}
+
+.question-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 330px;
+  margin: auto;
+}
+
+.yes-btn {
+  background: #b77d88;
+  color: #171214;
+}
+
+.yes-btn:hover {
+  background: #d39aa4;
+}
+
+.no-btn {
+  border-color: #594148;
+  opacity: 0.75;
+}
+
+/* =========================
+   OK FINAL
+========================= */
+
+#rejected {
+  background: #171214;
+}
+
+.ok-text {
+  font-size: 80px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.loading-text {
+  opacity: 0.45;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* =========================
+   RECUERDOS
+========================= */
+
+#memories {
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      #513038 0%,
+      transparent 50%
+    ),
+    #171214;
+}
+
+.timeline {
+  position: relative;
+  margin-top: 40px;
+}
+
+.timeline::before {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+
+  top: 0;
+  bottom: 0;
+
+  width: 1px;
+
+  background: #674850;
+
+  transform: translateX(-50%);
+}
+
+.memory {
+  position: relative;
+
+  margin-bottom: 45px;
+
+  text-align: left;
+
+  background: #241c1f;
+
+  border:
+    1px solid #49363b;
+
+  border-radius: 18px;
+
+  padding: 15px;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+.memory:nth-child(even) {
+  transform: translateX(12px);
+}
+
+.memory:nth-child(odd) {
+  transform: translateX(-12px);
+}
+
+.memory img {
+  width: 100%;
+  height: auto;
+  min-height: 200px;
+
+  display: block;
+
+  aspect-ratio: 1 / 1;
+
+  object-fit: cover;
+
+  border-radius: 12px;
+
+  margin-bottom: 15px;
+
+  background: #34262a;
+}
+
+.memory-date {
+  font-size: 12px;
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  color: #d59ca6;
+
+  margin-bottom: 8px;
+}
+
+.memory-title {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.memory-text {
+  color: #cdbcc0;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.memory-final {
+  margin-top: 60px;
+  padding-bottom: 40px;
+}
+
+/* =========================
+   ANIMACIONES
+========================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (min-width: 700px) {
+
+  .screen {
+    padding: 60px;
+  }
+
+}
